@@ -1,0 +1,491 @@
+@media (min-width: 640px) {
+    .daan-feature-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .daan-footer-inner {
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+    }
+}
+
+@media (min-width: 768px) {
+    .daan-navbar {
+        min-height: 5rem;
+    }
+
+    .daan-dashboard-topbar-inner {
+        min-height: 4.75rem;
+    }
+
+    .menu-toggle {
+        display: none;
+    }
+
+    .daan-hero {
+        grid-template-columns: minmax(0, 1.05fr) minmax(20rem, .95fr);
+    }
+
+    .daan-feature-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .daan-dashboard-grid-2 {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .daan-dashboard-grid-3 {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 767.98px) {
+    .daan-role-action-grid {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .menu-toggle {
+        display: inline-flex;
+    }
+
+    .nav-links {
+        position: absolute;
+        z-index: 20;
+        top: calc(100% + .35rem);
+        right: 1rem;
+        left: 1rem;
+        display: flex;
+        align-items: stretch;
+        flex-direction: column;
+        gap: var(--daan-space-2);
+        border: 1px solid var(--daan-border);
+        border-radius: var(--daan-radius-lg);
+        background: var(--daan-surface);
+        padding: var(--daan-space-3);
+        box-shadow: var(--daan-shadow-md);
+        visibility: hidden;
+        transform: translateY(-.25rem);
+        opacity: 0;
+        pointer-events: none;
+    }
+
+    .nav-links.is-open {
+        visibility: visible;
+        transform: translateY(0);
+        opacity: 1;
+        pointer-events: auto;
+    }
+
+    .nav-links > a:not(.daan-button),
+    .nav-links .text-link {
+        display: flex;
+        min-height: 2.75rem;
+        align-items: center;
+        padding-inline: var(--daan-space-3);
+    }
+
+    .inline-form {
+        display: flex;
+    }
+
+    .dashboard-layout {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .dashboard-sidebar {
+        max-width: 100%;
+        overflow-x: auto;
+    }
+
+    .dashboard-sidebar nav {
+        flex-direction: row;
+        width: max-content;
+        min-width: 100%;
+    }
+
+    .dashboard-link,
+    .dashboard-link-active {
+        flex: 0 0 auto;
+        white-space: nowrap;
+    }
+
+    .daan-dashboard-page,
+    .daan-admin-page {
+        width: min(100% - 1.25rem, var(--daan-content-width));
+        padding-block: var(--daan-space-6);
+    }
+
+    .daan-admin-banner-inner {
+        min-height: 3rem;
+    }
+
+    .daan-chart-container {
+        min-height: 13rem;
+        padding: var(--daan-space-3);
+    }
+
+    .daan-profile-overview {
+        gap: var(--daan-space-4);
+    }
+
+    .daan-profile-meta {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .daan-learning-layout {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .daan-learning-sidebar {
+        position: static;
+        max-height: 21rem;
+    }
+
+    .daan-course-filters {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .daan-course-search {
+        grid-column: 1 / -1;
+    }
+}
+
+@media (min-width: 768px) and (max-width: 1023.98px) {
+    .menu-toggle {
+        display: inline-flex;
+    }
+
+    .nav-links {
+        position: absolute;
+        z-index: 20;
+        top: calc(100% + .35rem);
+        right: 0;
+        display: flex;
+        width: min(24rem, calc(100vw - 2rem));
+        align-items: stretch;
+        flex-direction: column;
+        gap: var(--daan-space-2);
+        border: 1px solid var(--daan-border);
+        border-radius: var(--daan-radius-lg);
+        background: var(--daan-surface);
+        padding: var(--daan-space-3);
+        box-shadow: var(--daan-shadow-md);
+        visibility: hidden;
+        transform: translateY(-.25rem);
+        opacity: 0;
+        pointer-events: none;
+    }
+
+    .nav-links.is-open {
+        visibility: visible;
+        transform: translateY(0);
+        opacity: 1;
+        pointer-events: auto;
+    }
+
+    .nav-links > a:not(.daan-button) {
+        display: flex;
+        min-height: 2.75rem;
+        align-items: center;
+        padding-inline: var(--daan-space-3);
+    }
+}
+
+@media (max-width: 420px) {
+    .daan-button {
+        max-width: 100%;
+        padding-inline: .8rem;
+    }
+
+    .daan-modal-content {
+        padding: var(--daan-space-4);
+    }
+
+    .daan-topbar-actions {
+        gap: var(--daan-space-2);
+    }
+
+    .daan-account-name,
+    .daan-topbar-public-link {
+        display: none;
+    }
+
+    .daan-profile-overview {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .daan-profile-title-row {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .daan-profile-meta,
+    .daan-profile-form-grid,
+    .daan-email-change-form,
+    .daan-password-form {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .daan-form-grid-full {
+        grid-column: auto;
+    }
+
+    .daan-profile-section-heading {
+        flex-direction: column;
+    }
+
+    .daan-course-filters,
+    .daan-activity-grid,
+    .daan-course-facts,
+    .daan-course-detail-facts {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .daan-course-detail-header,
+    .daan-learning-course-summary {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .daan-learning-progress {
+        width: 100%;
+    }
+
+    .daan-course-actions,
+    .daan-course-actions > *,
+    .daan-course-actions form,
+    .daan-course-actions .daan-button {
+        width: 100%;
+    }
+
+    .daan-lesson-actions {
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+    .daan-lesson-actions > *,
+    .daan-lesson-actions form,
+    .daan-lesson-actions .daan-button {
+        width: 100%;
+    }
+}
+
+@media (max-width: 380px) {
+    .daan-admin-banner-inner {
+        align-items: flex-start;
+        flex-direction: column;
+        justify-content: center;
+        gap: var(--daan-space-1);
+        padding-block: var(--daan-space-2);
+    }
+}
+
+.daan-footer-columns {
+    margin-inline: auto;
+}
+
+@media (max-width: 767.98px) {
+    .daan-footer-columns {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 2rem 1.5rem;
+        padding-block: 2.75rem;
+    }
+
+    .daan-footer-brand {
+        grid-column: 1 / -1;
+    }
+
+    .daan-footer-bottom-inner {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: .45rem;
+        padding-block: 1rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .daan-footer-columns {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 1.65rem;
+    }
+
+    .daan-footer-brand {
+        grid-column: auto;
+    }
+}
+
+@media (max-width: 1023.98px) {
+    .daan-exam-stat-grid,
+    .daan-exam-result-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 767.98px) {
+    .daan-exam-stat-grid,
+    .daan-exam-result-grid {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .daan-exam-layout {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .daan-exam-navigator {
+        overflow-x: auto;
+    }
+
+    .daan-exam-navigator > div {
+        display: flex;
+        width: max-content;
+    }
+
+    .daan-exam-header,
+    .daan-exam-result-summary {
+        align-items: flex-start;
+        flex-direction: column;
+        display: flex;
+    }
+
+    .daan-exam-controls {
+        grid-template-columns: 1fr;
+    }
+
+    .daan-exam-controls form {
+        text-align: left;
+    }
+
+    .daan-exam-controls .daan-button,
+    .daan-exam-controls form,
+    .daan-exam-controls form .daan-button {
+        width: 100%;
+    }
+}
+
+@media (max-width: 1023.98px) {
+    .daan-learning-category-grid,
+    .daan-learning-material-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .daan-learning-material-filters {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .daan-learning-material-search {
+        grid-column: 1 / -1;
+    }
+}
+
+@media (max-width: 767.98px) {
+    .daan-learning-material-stats,
+    .daan-learning-category-grid,
+    .daan-learning-material-grid {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .daan-learning-progress-card {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .daan-learning-material-filters {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .daan-learning-filter-actions {
+        grid-column: auto;
+    }
+
+    .daan-recent-material-list {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .daan-learning-material-viewer-header {
+        flex-direction: column;
+        padding: var(--daan-space-5);
+    }
+
+    .daan-learning-viewer-content {
+        padding: var(--daan-space-6) var(--daan-space-5);
+    }
+
+    .daan-learning-viewer-footer {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .daan-learning-viewer-footer > :last-child {
+        justify-self: stretch;
+    }
+
+    .daan-learning-viewer-footer .daan-button,
+    .daan-learning-viewer-footer form,
+    .daan-learning-viewer-footer form .daan-button {
+        width: 100%;
+    }
+}
+
+@media (max-width: 1023.98px) {
+    .daan-document-upload-form {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .daan-document-dropzone {
+        grid-column: 1 / -1;
+    }
+
+    .daan-document-results-grid {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .daan-ai-layout {
+        grid-template-columns: 12rem minmax(0, 1fr);
+    }
+}
+
+@media (max-width: 767.98px) {
+    .daan-document-upload-form,
+    .daan-extracted-fields,
+    .daan-document-results-grid,
+    .daan-document-question-form,
+    .daan-ai-layout,
+    .daan-ai-compose {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .daan-document-actions,
+    .daan-ai-chat-header {
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+    .daan-document-actions .daan-button,
+    .daan-document-actions form,
+    .daan-document-actions form .daan-button,
+    .daan-document-question-form .daan-button,
+    .daan-ai-compose .daan-button {
+        width: 100%;
+    }
+
+    .daan-ai-sidebar {
+        overflow-x: auto;
+    }
+
+    .daan-ai-chat-header form {
+        width: 100%;
+    }
+
+    .daan-ai-chat-header form .daan-button {
+        width: 100%;
+    }
+
+    .daan-ai-messages {
+        min-height: 18rem;
+        padding: var(--daan-space-4);
+    }
+
+    .daan-ai-message {
+        max-width: 92%;
+    }
+}

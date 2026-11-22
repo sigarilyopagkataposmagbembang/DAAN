@@ -1,0 +1,27 @@
+{
+  "name": "daan/driver-assistance-platform",
+  "description": "DAAN driver assistance and education platform",
+  "type": "project",
+  "require": {
+    "php": "^8.3",
+    "ext-mbstring": "*",
+    "ext-fileinfo": "*",
+    "ext-pdo": "*",
+    "ext-pdo_pgsql": "*",
+    "vlucas/phpdotenv": "^5.6"
+  },
+  "autoload": {
+    "psr-4": {
+      "Daan\\": "app/"
+    }
+  },
+  "scripts": {
+    "db:check": "php database/check-connection.php",
+    "db:migrate": "php database/migrate.php",
+    "db:seed": "php database/seed.php"
+  },
+  "config": {
+    "sort-packages": true,
+    "optimize-autoloader": true
+  }
+}

@@ -1,0 +1,286 @@
+.daan-container {
+    width: min(var(--daan-content-width), calc(100% - 2rem));
+    margin-inline: auto;
+}
+
+.daan-container-narrow {
+    width: min(var(--daan-content-narrow), calc(100% - 2rem));
+    margin-inline: auto;
+}
+
+.daan-public-header {
+    position: sticky;
+    z-index: 50;
+    top: 0;
+    border-bottom: 1px solid transparent;
+    background: rgb(248 250 252 / 84%);
+    backdrop-filter: blur(16px);
+    transition: background-color var(--daan-transition-normal), border-color var(--daan-transition-normal), box-shadow var(--daan-transition-normal);
+}
+
+.daan-public-header-home {
+    background: rgb(248 250 252 / 72%);
+}
+
+.daan-public-header.is-scrolled {
+    border-bottom-color: rgb(20 45 78 / 8%);
+    background: rgb(255 255 255 / 94%);
+    box-shadow: 0 8px 24px rgb(20 45 78 / 5%);
+}
+
+.daan-navbar {
+    position: relative;
+    display: flex;
+    min-height: 4.5rem;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--daan-space-4);
+}
+
+.daan-dashboard-topbar {
+    border-bottom: 1px solid var(--daan-border);
+    background: var(--daan-surface);
+}
+
+.daan-dashboard-topbar-inner {
+    display: flex;
+    min-height: 4.5rem;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--daan-space-4);
+}
+
+.daan-topbar-actions {
+    display: flex;
+    align-items: center;
+    gap: var(--daan-space-5);
+}
+
+.daan-brand {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--daan-space-3);
+    color: var(--daan-primary-navy);
+    font-size: 1.15rem;
+    font-weight: 700;
+    letter-spacing: -.025em;
+    text-decoration: none;
+}
+
+.daan-brand:hover {
+    color: var(--daan-primary-navy);
+}
+
+.daan-brand-mark {
+    display: inline-flex;
+    width: 2.5rem;
+    height: 2.5rem;
+    align-items: center;
+    justify-content: center;
+    border-radius: var(--daan-radius-md);
+    background: var(--daan-primary-navy);
+    color: var(--daan-surface);
+}
+
+.daan-topbar-public-link,
+.daan-account-name {
+    color: var(--daan-text-secondary);
+    font-size: var(--daan-font-size-sm);
+    text-decoration: none;
+}
+
+.daan-topbar-public-link:hover {
+    color: var(--daan-primary-blue);
+}
+
+.nav-links > a[aria-current="page"] {
+    color: var(--daan-primary-navy);
+}
+
+.daan-main {
+    min-height: 55vh;
+}
+
+.daan-page-section {
+    padding-block: clamp(2.5rem, 6vw, 4.5rem);
+}
+
+.daan-hero {
+    display: grid;
+    align-items: center;
+    gap: clamp(2rem, 5vw, 4rem);
+    padding-block: clamp(3rem, 7vw, 5.5rem);
+}
+
+.daan-hero-copy {
+    max-width: 42rem;
+}
+
+.daan-hero-panel {
+    border: 1px solid var(--daan-border);
+    border-radius: var(--daan-radius-xl);
+    background: var(--daan-surface);
+    padding: clamp(1.5rem, 4vw, 2.5rem);
+}
+
+.daan-feature-grid {
+    display: grid;
+    gap: var(--daan-space-5);
+}
+
+.daan-public-band {
+    background: var(--daan-surface);
+}
+
+.daan-auth-shell {
+    display: grid;
+    min-height: 60vh;
+    place-items: center;
+    padding-block: clamp(2.5rem, 7vw, 4.5rem);
+}
+
+.daan-dashboard-page,
+.daan-admin-page {
+    width: min(var(--daan-content-width), calc(100% - 2rem));
+    margin-inline: auto;
+    padding-block: var(--daan-space-8);
+}
+
+.daan-dashboard-heading {
+    margin-bottom: var(--daan-space-8);
+}
+
+.dashboard-layout {
+    display: grid;
+    grid-template-columns: var(--daan-sidebar-width) minmax(0, 1fr);
+    gap: var(--daan-space-6);
+    align-items: start;
+}
+
+.dashboard-content {
+    min-width: 0;
+}
+
+.daan-admin-banner {
+    background: var(--daan-primary-navy);
+    color: var(--daan-surface);
+}
+
+.daan-admin-banner-inner {
+    display: flex;
+    min-height: 3.5rem;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--daan-space-4);
+}
+
+.daan-dashboard-grid {
+    display: grid;
+    gap: var(--daan-space-5);
+}
+
+.daan-chart-container {
+    position: relative;
+    min-height: 16rem;
+    border: 1px solid var(--daan-border);
+    border-radius: var(--daan-radius-lg);
+    background: var(--daan-surface);
+    padding: var(--daan-space-5);
+}
+
+.daan-footer {
+    margin-top: var(--daan-space-16);
+    border-top: 1px solid var(--daan-border);
+    background: var(--daan-surface);
+}
+
+.daan-footer-inner {
+    display: flex;
+    flex-direction: column;
+    gap: var(--daan-space-3);
+    padding-block: var(--daan-space-8);
+}
+
+.daan-footer p {
+    margin: 0;
+}
+
+.daan-footer-public {
+    margin-top: 0;
+    border-top: 1px solid #e3e9ee;
+    background: #fff;
+}
+
+.daan-footer-columns {
+    display: grid;
+    width: min(74rem, calc(100% - 3rem));
+    grid-template-columns: minmax(13rem, 1.6fr) repeat(3, minmax(8rem, 1fr));
+    gap: 2rem;
+    padding-block: 3.5rem;
+}
+
+.daan-footer-brand .daan-brand {
+    margin-bottom: .85rem;
+}
+
+.daan-footer-brand > p {
+    max-width: 18rem;
+    color: var(--daan-text-secondary);
+    font-size: .82rem;
+    line-height: 1.7;
+}
+
+.daan-footer-group {
+    display: flex;
+    align-items: flex-start;
+    flex-direction: column;
+    gap: .65rem;
+}
+
+.daan-footer-group h2 {
+    margin: .15rem 0 .35rem;
+    color: var(--daan-primary-navy);
+    font-size: .75rem;
+    font-weight: 700;
+    letter-spacing: .06em;
+    text-transform: uppercase;
+}
+
+.daan-footer-group a,
+.daan-footer-group p {
+    color: var(--daan-text-secondary);
+    font-size: .78rem;
+    line-height: 1.6;
+    text-decoration: none;
+}
+
+.daan-footer-group a:hover {
+    color: var(--daan-primary-blue);
+}
+
+.daan-footer-group p {
+    max-width: 14rem;
+    margin-top: .2rem;
+    color: #8290a0;
+    font-size: .7rem;
+}
+
+.daan-footer-bottom {
+    border-top: 1px solid #e9eef2;
+}
+
+.daan-footer-bottom-inner {
+    display: flex;
+    width: min(74rem, calc(100% - 3rem));
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem 2rem;
+    margin-inline: auto;
+    padding-block: 1.15rem;
+}
+
+.daan-footer-bottom-inner p {
+    color: #788697;
+    font-size: .69rem;
+    line-height: 1.6;
+}

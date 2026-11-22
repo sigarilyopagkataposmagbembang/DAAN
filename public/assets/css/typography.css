@@ -1,0 +1,77 @@
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    color: var(--daan-text-primary);
+    font-weight: 600;
+    line-height: var(--daan-line-heading);
+}
+
+h1,
+h2,
+h3,
+p {
+    margin-top: 0;
+}
+
+h1,
+.daan-heading-display {
+    font-size: clamp(2.15rem, 3.4vw, 3rem);
+    letter-spacing: -.035em;
+    line-height: var(--daan-line-tight);
+}
+
+h2,
+.daan-heading-section {
+    font-size: clamp(1.5rem, 2.4vw, 1.875rem);
+    letter-spacing: -.02em;
+}
+
+h3,
+.daan-heading-subsection {
+    font-size: var(--daan-font-size-xl);
+}
+
+p {
+    line-height: var(--daan-line-body);
+}
+
+small,
+.daan-caption {
+    color: var(--daan-text-secondary);
+    font-size: var(--daan-font-size-xs);
+    line-height: 1.5;
+}
+
+label,
+.daan-label {
+    color: var(--daan-text-primary);
+    font-size: var(--daan-font-size-sm);
+    font-weight: 500;
+}
+
+a {
+    color: var(--daan-primary-blue);
+    text-decoration-thickness: .08em;
+    text-underline-offset: .2em;
+}
+
+a:hover {
+    color: var(--daan-hover-primary);
+}
+
+code,
+pre {
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+}
+
+.daan-eyebrow {
+    color: var(--daan-primary-blue);
+    font-size: var(--daan-font-size-xs);
+    font-weight: 700;
+    letter-spacing: .08em;
+    line-height: 1.4;
+    text-transform: uppercase;
+}

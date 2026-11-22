@@ -1,0 +1,52 @@
+.daan-muted {
+    color: var(--daan-text-secondary);
+}
+
+.daan-text-primary {
+    color: var(--daan-text-primary);
+}
+
+.daan-text-link {
+    color: var(--daan-primary-blue);
+    text-decoration: none;
+}
+
+.daan-text-link:hover {
+    color: var(--daan-hover-primary);
+    text-decoration: underline;
+}
+
+.daan-surface {
+    border: 1px solid var(--daan-border);
+    border-radius: var(--daan-radius-lg);
+    background: var(--daan-surface);
+}
+
+.daan-stack {
+    display: flex;
+    flex-direction: column;
+    gap: var(--daan-space-4);
+}
+
+.daan-inline-actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: var(--daan-space-3);
+}
+
+.daan-truncate {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.daan-visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    clip-path: inset(50%);
+}

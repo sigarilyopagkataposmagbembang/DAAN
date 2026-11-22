@@ -1,0 +1,2442 @@
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible,
+summary:focus-visible,
+[tabindex]:focus-visible {
+    outline: 3px solid var(--daan-focus-ring);
+    outline-offset: 3px;
+}
+
+.skip-link {
+    position: absolute;
+    z-index: 100;
+    top: var(--daan-space-2);
+    left: var(--daan-space-2);
+    transform: translateY(-160%);
+    border-radius: var(--daan-radius-md);
+    background: var(--daan-surface);
+    padding: var(--daan-space-3) var(--daan-space-4);
+    color: var(--daan-primary-navy);
+    box-shadow: var(--daan-shadow-md);
+}
+
+.skip-link:focus {
+    transform: translateY(0);
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: var(--daan-space-6);
+    transition: opacity var(--daan-transition-fast), transform var(--daan-transition-fast), visibility var(--daan-transition-fast);
+}
+
+.nav-links > a:not(.daan-button),
+.text-link {
+    color: var(--daan-text-secondary);
+    font-size: var(--daan-font-size-sm);
+    font-weight: 500;
+    text-decoration: none;
+}
+
+.nav-links > a:hover,
+.text-link:hover {
+    color: var(--daan-primary-blue);
+}
+
+.inline-form {
+    display: inline-flex;
+}
+
+.text-link {
+    border: 0;
+    background: transparent;
+    padding: 0;
+}
+
+.menu-toggle {
+    display: inline-flex;
+    min-width: 2.75rem;
+    min-height: 2.75rem;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid var(--daan-border);
+    border-radius: var(--daan-radius-md);
+    background: var(--daan-surface);
+    color: var(--daan-primary-navy);
+}
+
+.daan-auth-card {
+    max-width: 32rem;
+    box-shadow: var(--daan-shadow-md);
+}
+
+.daan-form-stack {
+    display: flex;
+    flex-direction: column;
+    gap: var(--daan-space-5);
+}
+
+.daan-form-stack > div {
+    min-width: 0;
+}
+
+.daan-field-help {
+    color: var(--daan-text-secondary);
+    font-size: var(--daan-font-size-xs);
+    line-height: 1.5;
+}
+
+.daan-button {
+    display: inline-flex;
+    min-height: 2.75rem;
+    align-items: center;
+    justify-content: center;
+    gap: var(--daan-space-2);
+    border: 1px solid transparent;
+    border-radius: var(--daan-radius-md);
+    padding: .65rem 1rem;
+    font-size: var(--daan-font-size-sm);
+    font-weight: 600;
+    line-height: 1.25;
+    text-align: center;
+    text-decoration: none;
+    transition: color var(--daan-transition-fast), background-color var(--daan-transition-fast), border-color var(--daan-transition-fast), box-shadow var(--daan-transition-fast), transform var(--daan-transition-fast);
+}
+
+.daan-button:hover {
+    text-decoration: none;
+}
+
+.daan-button:active {
+    transform: translateY(1px);
+}
+
+.daan-button:disabled,
+.daan-button[aria-disabled="true"] {
+    opacity: .58;
+    pointer-events: none;
+}
+
+.daan-button-primary {
+    background: var(--daan-primary-blue);
+    color: var(--daan-surface);
+}
+
+.daan-button-primary:hover {
+    background: var(--daan-hover-primary);
+    color: var(--daan-surface);
+}
+
+.daan-button-secondary {
+    border-color: var(--daan-border);
+    background: var(--daan-surface);
+    color: var(--daan-primary-navy);
+}
+
+.daan-button-secondary:hover {
+    border-color: #b7c5d6;
+    background: var(--daan-hover-surface);
+    color: var(--daan-primary-navy);
+}
+
+.daan-button-outline {
+    border-color: var(--daan-primary-blue);
+    background: transparent;
+    color: var(--daan-primary-blue);
+}
+
+.daan-button-outline:hover {
+    background: var(--daan-light-blue);
+    color: var(--daan-hover-primary);
+}
+
+.daan-button-danger {
+    background: var(--daan-danger);
+    color: var(--daan-surface);
+}
+
+.daan-button-danger:hover {
+    background: #b91c1c;
+    color: var(--daan-surface);
+}
+
+.feature-card,
+.dashboard-card,
+.daan-card {
+    display: block;
+    min-width: 0;
+    border: 1px solid var(--daan-border);
+    border-radius: var(--daan-radius-lg);
+    background: var(--daan-surface);
+    padding: var(--daan-space-6);
+    box-shadow: var(--daan-shadow-sm);
+}
+
+.feature-card {
+    color: inherit;
+    text-decoration: none;
+    transition: border-color var(--daan-transition-normal), box-shadow var(--daan-transition-normal), transform var(--daan-transition-normal);
+}
+
+.feature-card:hover {
+    transform: translateY(-2px);
+    border-color: #bdcbe0;
+    box-shadow: var(--daan-shadow-md);
+    color: inherit;
+}
+
+.daan-info-panel {
+    border: 1px solid #cbd9e8;
+    border-left: 4px solid var(--daan-primary-blue);
+    border-radius: var(--daan-radius-md);
+    background: var(--daan-light-blue);
+    padding: var(--daan-space-4);
+    color: var(--daan-info-text);
+}
+
+.daan-alert {
+    border: 1px solid transparent;
+    border-radius: var(--daan-radius-md);
+    padding: var(--daan-space-3) var(--daan-space-4);
+    font-size: var(--daan-font-size-sm);
+}
+
+.daan-alert-success {
+    border-color: #b8e3d8;
+    background: var(--daan-success-surface);
+    color: var(--daan-success-text);
+}
+
+.daan-alert-warning {
+    border-color: #f5d28a;
+    background: var(--daan-warning-surface);
+    color: var(--daan-warning-text);
+}
+
+.daan-alert-error,
+.daan-alert-danger {
+    border-color: #fecaca;
+    background: var(--daan-danger-surface);
+    color: var(--daan-danger-text);
+}
+
+.daan-alert-info {
+    border-color: #cbd9e8;
+    background: var(--daan-info-surface);
+    color: var(--daan-info-text);
+}
+
+.daan-badge {
+    display: inline-flex;
+    min-height: 1.5rem;
+    align-items: center;
+    border: 1px solid transparent;
+    border-radius: var(--daan-radius-pill);
+    padding: .15rem .6rem;
+    font-size: var(--daan-font-size-xs);
+    font-weight: 600;
+    line-height: 1.2;
+}
+
+.daan-badge-primary { background: var(--daan-light-blue); color: var(--daan-primary-navy); }
+.daan-badge-success { background: var(--daan-success-surface); color: var(--daan-success-text); }
+.daan-badge-warning { background: var(--daan-warning-surface); color: var(--daan-warning-text); }
+.daan-badge-danger { background: var(--daan-danger-surface); color: var(--daan-danger-text); }
+
+.form-label {
+    display: inline-block;
+    margin-bottom: var(--daan-space-2);
+    color: var(--daan-text-primary);
+    font-size: var(--daan-font-size-sm);
+    font-weight: 600;
+}
+
+.form-control,
+.form-select,
+.daan-input,
+.daan-select,
+.daan-textarea {
+    width: 100%;
+    min-height: 2.75rem;
+    border: 1px solid #cbd5e1;
+    border-radius: var(--daan-radius-md);
+    background-color: var(--daan-surface);
+    color: var(--daan-text-primary);
+    font-family: var(--daan-font-family);
+    font-size: var(--daan-font-size-sm);
+    line-height: 1.5;
+    box-shadow: none;
+    transition: border-color var(--daan-transition-fast), box-shadow var(--daan-transition-fast), background-color var(--daan-transition-fast);
+}
+
+.form-control,
+.form-select,
+.daan-input,
+.daan-select {
+    padding: .625rem .75rem;
+}
+
+.daan-textarea {
+    min-height: 7rem;
+    padding: .75rem;
+    resize: vertical;
+}
+
+.form-control::placeholder,
+.daan-input::placeholder,
+.daan-textarea::placeholder {
+    color: #64748b;
+    opacity: 1;
+}
+
+.form-control:focus,
+.form-select:focus,
+.daan-input:focus,
+.daan-select:focus,
+.daan-textarea:focus {
+    border-color: var(--daan-primary-blue);
+    background-color: var(--daan-surface);
+    color: var(--daan-text-primary);
+    box-shadow: 0 0 0 3px rgb(37 99 235 / 16%);
+}
+
+input[type="checkbox"],
+input[type="radio"] {
+    accent-color: var(--daan-primary-blue);
+}
+
+.form-check-input:checked {
+    border-color: var(--daan-primary-blue);
+    background-color: var(--daan-primary-blue);
+}
+
+.is-invalid,
+.form-control.is-invalid,
+.form-select.is-invalid {
+    border-color: var(--daan-danger);
+}
+
+.field-error,
+.invalid-feedback {
+    display: block;
+    margin-top: var(--daan-space-1);
+    color: var(--daan-danger-text);
+    font-size: var(--daan-font-size-xs);
+}
+
+.daan-search {
+    position: relative;
+    width: min(100%, 28rem);
+}
+
+.daan-search input {
+    width: 100%;
+    min-height: 2.75rem;
+    border: 1px solid #cbd5e1;
+    border-radius: var(--daan-radius-md);
+    background: var(--daan-surface);
+    padding: .65rem .85rem;
+    color: var(--daan-text-primary);
+}
+
+.table-scroll {
+    max-width: 100%;
+    overflow-x: auto;
+    border: 1px solid var(--daan-border);
+    border-radius: var(--daan-radius-lg);
+    background: var(--daan-surface);
+    -webkit-overflow-scrolling: touch;
+}
+
+.daan-table {
+    width: 100%;
+    min-width: 38rem;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+.daan-table th,
+.daan-table td {
+    border-bottom: 1px solid var(--daan-border);
+    padding: .8rem 1rem;
+    font-size: var(--daan-font-size-sm);
+    vertical-align: middle;
+}
+
+.daan-table th {
+    background: #f1f5f9;
+    color: var(--daan-text-primary);
+    font-weight: 600;
+}
+
+.daan-table tbody tr:hover {
+    background: #f8fafc;
+}
+
+.daan-table tr:last-child td {
+    border-bottom: 0;
+}
+
+.daan-modal {
+    width: min(32rem, calc(100vw - 2rem));
+    max-width: none;
+    max-height: min(85vh, 48rem);
+    overflow: auto;
+    border: 1px solid var(--daan-border);
+    border-radius: var(--daan-radius-xl);
+    padding: 0;
+    background: var(--daan-surface);
+    color: var(--daan-text-primary);
+    box-shadow: var(--daan-shadow-dialog);
+}
+
+.daan-modal::backdrop {
+    background: rgb(15 23 42 / 46%);
+}
+
+.daan-modal-content {
+    padding: var(--daan-space-6);
+}
+
+.daan-dropdown {
+    position: relative;
+}
+
+.daan-dropdown > summary {
+    cursor: pointer;
+    list-style: none;
+}
+
+.daan-dropdown > summary::-webkit-details-marker {
+    display: none;
+}
+
+.daan-dropdown-menu {
+    position: absolute;
+    z-index: 20;
+    top: calc(100% + .4rem);
+    right: 0;
+    min-width: 12rem;
+    border: 1px solid var(--daan-border);
+    border-radius: var(--daan-radius-md);
+    background: var(--daan-surface);
+    padding: var(--daan-space-2);
+    box-shadow: var(--daan-shadow-md);
+    visibility: hidden;
+    transform: translateY(-.25rem);
+    opacity: 0;
+    transition: opacity var(--daan-transition-fast), transform var(--daan-transition-fast), visibility var(--daan-transition-fast);
+}
+
+.daan-dropdown[open] .daan-dropdown-menu {
+    visibility: visible;
+    transform: translateY(0);
+    opacity: 1;
+}
+
+[data-tooltip] {
+    position: relative;
+}
+
+[data-tooltip]::after {
+    position: absolute;
+    z-index: 30;
+    bottom: calc(100% + .45rem);
+    left: 50%;
+    width: max-content;
+    max-width: 16rem;
+    transform: translate(-50%, .2rem);
+    border-radius: var(--daan-radius-sm);
+    background: var(--daan-primary-navy);
+    padding: .35rem .55rem;
+    color: var(--daan-surface);
+    content: attr(data-tooltip);
+    font-size: var(--daan-font-size-xs);
+    line-height: 1.4;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity var(--daan-transition-fast), transform var(--daan-transition-fast);
+}
+
+[data-tooltip]:hover::after,
+[data-tooltip]:focus-visible::after {
+    transform: translate(-50%, 0);
+    opacity: 1;
+}
+
+.daan-breadcrumbs,
+.daan-pagination {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: var(--daan-space-2);
+}
+
+.daan-breadcrumbs {
+    color: var(--daan-text-secondary);
+    font-size: var(--daan-font-size-sm);
+}
+
+.daan-breadcrumbs a {
+    color: var(--daan-primary-blue);
+}
+
+.daan-pagination a,
+.daan-pagination span {
+    display: inline-flex;
+    min-width: 2.5rem;
+    min-height: 2.5rem;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid var(--daan-border);
+    border-radius: var(--daan-radius-md);
+    background: var(--daan-surface);
+    padding-inline: var(--daan-space-3);
+    color: var(--daan-text-primary);
+    text-decoration: none;
+}
+
+.daan-pagination [aria-current="page"] {
+    border-color: var(--daan-primary-blue);
+    background: var(--daan-light-blue);
+    color: var(--daan-primary-navy);
+    font-weight: 600;
+}
+
+.dashboard-sidebar {
+    align-self: start;
+    border: 1px solid var(--daan-border);
+    border-radius: var(--daan-radius-lg);
+    background: var(--daan-surface);
+    padding: var(--daan-space-4);
+    transition: border-color var(--daan-transition-normal), box-shadow var(--daan-transition-normal);
+}
+
+.dashboard-link,
+.dashboard-link-active {
+    display: flex;
+    min-height: 2.75rem;
+    align-items: center;
+    gap: var(--daan-space-3);
+    border-radius: var(--daan-radius-md);
+    padding: .65rem .75rem;
+    color: var(--daan-text-secondary);
+    font-size: var(--daan-font-size-sm);
+    text-decoration: none;
+    transition: background-color var(--daan-transition-fast), color var(--daan-transition-fast), transform var(--daan-transition-fast);
+}
+
+.dashboard-link:hover {
+    background: var(--daan-hover-surface);
+    color: var(--daan-primary-navy);
+    transform: translateX(2px);
+}
+
+.dashboard-link-active {
+    background: var(--daan-light-blue);
+    color: var(--daan-primary-navy);
+    font-weight: 600;
+}
+
+.dashboard-link svg {
+    width: 1.1rem;
+    height: 1.1rem;
+    flex: 0 0 auto;
+}
+
+.daan-chart-container canvas {
+    max-height: 24rem;
+}
+
+.daan-courses-page {
+    gap: var(--daan-space-5);
+}
+
+.daan-course-stat-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 10rem), 1fr));
+    gap: var(--daan-space-3);
+}
+
+.daan-course-stat {
+    display: flex;
+    min-width: 0;
+    min-height: 6rem;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: var(--daan-space-2);
+    border: 1px solid var(--daan-border);
+    border-radius: var(--daan-radius-lg);
+    background: var(--daan-surface);
+    padding: var(--daan-space-4);
+    box-shadow: var(--daan-shadow-sm);
+}
+
+.daan-course-stat span {
+    color: var(--daan-text-secondary);
+    font-size: var(--daan-font-size-sm);
+}
+
+.daan-course-stat strong {
+    color: var(--daan-primary-navy);
+    font-size: 1.65rem;
+    line-height: 1;
+}
+
+.daan-course-filters {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    align-items: end;
+    gap: var(--daan-space-4);
+    margin-top: var(--daan-space-5);
+}
+
+.daan-course-filters > div {
+    min-width: 0;
+}
+
+.daan-course-search {
+    grid-column: span 2;
+}
+
+.daan-course-filter-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--daan-space-2);
+}
+
+.daan-course-result-count {
+    margin: var(--daan-space-5) 0 var(--daan-space-3);
+    color: var(--daan-text-secondary);
+    font-size: var(--daan-font-size-sm);
+}
+
+.daan-course-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 19rem), 1fr));
+    gap: var(--daan-space-4);
+}
+
+.daan-course-card {
+    display: flex;
+    min-width: 0;
+    flex-direction: column;
+    overflow: hidden;
+    border: 1px solid var(--daan-border);
+    border-radius: var(--daan-radius-lg);
+    background: var(--daan-surface);
+    box-shadow: var(--daan-shadow-sm);
+    transition: border-color var(--daan-transition-normal), box-shadow var(--daan-transition-normal), transform var(--daan-transition-normal);
+}
+
+.daan-course-card:hover {
+    transform: translateY(-2px);
+    border-color: #bdcbe0;
+    box-shadow: var(--daan-shadow-md);
+}
+
+.daan-course-placeholder {
+    display: flex;
+    min-height: 8rem;
+    align-items: center;
+    justify-content: center;
+    border-bottom: 1px solid var(--daan-border);
+    background: var(--daan-light-blue);
+    color: var(--daan-primary-navy);
+}
+
+.daan-course-placeholder svg {
+    width: 2rem;
+    height: 2rem;
+}
+
+.daan-course-placeholder-large {
+    width: 6rem;
+    min-width: 6rem;
+    min-height: 6rem;
+    border: 1px solid var(--daan-border);
+    border-radius: var(--daan-radius-lg);
+}
+
+.daan-course-card-body {
+    display: flex;
+    min-width: 0;
+    flex: 1;
+    flex-direction: column;
+    gap: var(--daan-space-4);
+    padding: var(--daan-space-5);
+}
+
+.daan-course-tags {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: var(--daan-space-2);
+}
+
+.daan-course-title {
+    margin: var(--daan-space-3) 0 var(--daan-space-2);
+    color: var(--daan-primary-navy);
+    font-size: 1.15rem;
+    font-weight: 650;
+    line-height: 1.35;
+    overflow-wrap: anywhere;
+}
+
+.daan-course-summary {
+    display: -webkit-box;
+    overflow: hidden;
+    margin: 0;
+    color: var(--daan-text-secondary);
+    font-size: var(--daan-font-size-sm);
+    line-height: 1.55;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 3;
+}
+
+.daan-course-facts,
+.daan-course-detail-facts {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--daan-space-3);
+    margin: 0;
+}
+
+.daan-course-facts > div,
+.daan-course-detail-facts > div {
+    min-width: 0;
+}
+
+.daan-course-facts dt,
+.daan-course-detail-facts dt {
+    color: var(--daan-text-secondary);
+    font-size: var(--daan-font-size-xs);
+    font-weight: 600;
+}
+
+.daan-course-facts dd,
+.daan-course-detail-facts dd {
+    margin: var(--daan-space-1) 0 0;
+    color: var(--daan-text-primary);
+    font-size: var(--daan-font-size-sm);
+    overflow-wrap: anywhere;
+}
+
+.daan-course-progress-block {
+    width: 100%;
+}
+
+.daan-course-progress-label {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--daan-space-3);
+    color: var(--daan-text-primary);
+    font-size: var(--daan-font-size-sm);
+}
+
+.daan-course-progress-label strong {
+    color: var(--daan-primary-navy);
+}
+
+.daan-course-progress {
+    height: .6rem;
+    overflow: hidden;
+    border-radius: var(--daan-radius-pill);
+    background: #e2e8f0;
+}
+
+.daan-course-progress > span {
+    display: block;
+    height: 100%;
+    border-radius: inherit;
+    background: var(--daan-primary-blue);
+    transition: width var(--daan-transition-normal);
+}
+
+.daan-course-progress-caption,
+.daan-course-unavailable-note,
+.daan-empty-copy {
+    margin: var(--daan-space-2) 0 0;
+    color: var(--daan-text-secondary);
+    font-size: var(--daan-font-size-xs);
+    line-height: 1.5;
+}
+
+.daan-course-actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: var(--daan-space-2);
+    margin-top: auto;
+}
+
+.daan-course-actions form,
+.daan-course-enrollment-action form {
+    margin: 0;
+}
+
+.daan-course-detail {
+    gap: var(--daan-space-4);
+}
+
+.daan-course-detail-header {
+    display: flex;
+    align-items: flex-start;
+    gap: var(--daan-space-5);
+}
+
+.daan-course-detail-heading {
+    min-width: 0;
+}
+
+.daan-course-detail-heading .daan-heading-subsection {
+    margin-bottom: 0;
+}
+
+.daan-course-reading-text {
+    margin-top: var(--daan-space-3);
+    color: var(--daan-text-primary);
+    font-size: var(--daan-font-size-base);
+    line-height: 1.75;
+    overflow-wrap: anywhere;
+}
+
+.daan-course-section-title {
+    margin: var(--daan-space-6) 0 0;
+    color: var(--daan-primary-navy);
+    font-size: var(--daan-font-size-lg);
+    font-weight: 650;
+}
+
+.daan-course-outline {
+    display: flex;
+    flex-direction: column;
+    gap: var(--daan-space-3);
+    margin-bottom: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.daan-course-outline li {
+    display: flex;
+    align-items: center;
+    gap: var(--daan-space-3);
+    border: 1px solid var(--daan-border);
+    border-radius: var(--daan-radius-md);
+    padding: var(--daan-space-3);
+}
+
+.daan-course-outline-number {
+    display: inline-flex;
+    width: 2rem;
+    height: 2rem;
+    flex: 0 0 2rem;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: var(--daan-light-blue);
+    color: var(--daan-primary-navy);
+    font-size: var(--daan-font-size-sm);
+    font-weight: 700;
+}
+
+.daan-course-outline-content {
+    display: flex;
+    min-width: 0;
+    flex-direction: column;
+    gap: var(--daan-space-1);
+}
+
+.daan-course-outline-content strong {
+    color: var(--daan-text-primary);
+    font-size: var(--daan-font-size-sm);
+    overflow-wrap: anywhere;
+}
+
+.daan-course-outline-content > span {
+    color: var(--daan-text-secondary);
+    font-size: var(--daan-font-size-xs);
+}
+
+.daan-course-table-wrap {
+    overflow-x: auto;
+    border: 1px solid var(--daan-border);
+    border-radius: var(--daan-radius-md);
+    -webkit-overflow-scrolling: touch;
+}
+
+.daan-course-table {
+    width: 100%;
+    min-width: 38rem;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+.daan-course-table th,
+.daan-course-table td {
+    border-bottom: 1px solid var(--daan-border);
+    padding: var(--daan-space-3);
+    font-size: var(--daan-font-size-sm);
+    vertical-align: middle;
+}
+
+.daan-course-table th {
+    background: #f1f5f9;
+    color: var(--daan-text-primary);
+    font-weight: 600;
+}
+
+.daan-course-table tr:last-child td {
+    border-bottom: 0;
+}
+
+.daan-course-table td:first-child {
+    min-width: 16rem;
+}
+
+.daan-course-table td:first-child strong,
+.daan-course-table td:first-child span {
+    display: block;
+}
+
+.daan-course-table td:first-child span {
+    margin-top: var(--daan-space-1);
+    color: var(--daan-text-secondary);
+    font-size: var(--daan-font-size-xs);
+}
+
+.daan-activity-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--daan-space-4);
+}
+
+.daan-activity-panel {
+    min-width: 0;
+    border: 1px solid var(--daan-border);
+    border-radius: var(--daan-radius-md);
+    padding: var(--daan-space-4);
+}
+
+.daan-activity-panel h3 {
+    margin: 0;
+    color: var(--daan-primary-navy);
+    font-size: var(--daan-font-size-base);
+    font-weight: 650;
+}
+
+.daan-activity-panel ul {
+    display: flex;
+    flex-direction: column;
+    gap: var(--daan-space-3);
+    margin: var(--daan-space-3) 0 0;
+    padding: 0;
+    list-style: none;
+}
+
+.daan-activity-panel li {
+    min-width: 0;
+    border-top: 1px solid var(--daan-border);
+    padding-top: var(--daan-space-3);
+}
+
+.daan-activity-panel li a,
+.daan-activity-panel li span {
+    display: block;
+    overflow-wrap: anywhere;
+}
+
+.daan-activity-panel li a {
+    color: var(--daan-primary-blue);
+    font-size: var(--daan-font-size-sm);
+    font-weight: 600;
+}
+
+.daan-activity-panel li span {
+    margin-top: var(--daan-space-1);
+    color: var(--daan-text-secondary);
+    font-size: var(--daan-font-size-xs);
+}
+
+.daan-empty-state {
+    display: flex;
+    min-height: 12rem;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: var(--daan-space-3);
+    padding: var(--daan-space-6);
+    text-align: center;
+}
+
+.daan-empty-state > svg {
+    width: 2rem;
+    height: 2rem;
+    color: var(--daan-text-secondary);
+}
+
+.daan-empty-state h2,
+.daan-empty-state h3 {
+    margin: 0;
+    color: var(--daan-primary-navy);
+    font-size: var(--daan-font-size-lg);
+    font-weight: 650;
+}
+
+.daan-empty-state p {
+    max-width: 34rem;
+    margin: 0;
+    color: var(--daan-text-secondary);
+    font-size: var(--daan-font-size-sm);
+    line-height: 1.6;
+}
+
+.daan-learning-space {
+    display: flex;
+    flex-direction: column;
+    gap: var(--daan-space-5);
+}
+
+.daan-learning-header {
+    display: flex;
+    flex-direction: column;
+    gap: var(--daan-space-4);
+}
+
+.daan-learning-course-summary {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: var(--daan-space-5);
+}
+
+.daan-learning-progress {
+    display: grid;
+    width: min(100%, 16rem);
+    grid-template-columns: 1fr auto;
+    gap: var(--daan-space-2);
+    color: var(--daan-text-secondary);
+    font-size: var(--daan-font-size-xs);
+}
+
+.daan-learning-progress strong {
+    color: var(--daan-primary-navy);
+}
+
+.daan-learning-progress .daan-course-progress {
+    grid-column: 1 / -1;
+}
+
+.daan-learning-layout {
+    display: grid;
+    grid-template-columns: minmax(14rem, 17rem) minmax(0, 1fr);
+    align-items: start;
+    gap: var(--daan-space-5);
+}
+
+.daan-learning-sidebar {
+    position: sticky;
+    top: var(--daan-space-4);
+    max-height: calc(100vh - 2rem);
+    overflow-y: auto;
+    border: 1px solid var(--daan-border);
+    border-radius: var(--daan-radius-lg);
+    background: var(--daan-surface);
+    padding: var(--daan-space-4);
+}
+
+.daan-learning-sidebar > h3 {
+    margin: 0 0 var(--daan-space-4);
+    color: var(--daan-primary-navy);
+    font-size: var(--daan-font-size-base);
+    font-weight: 650;
+}
+
+.daan-learning-module + .daan-learning-module {
+    margin-top: var(--daan-space-4);
+    border-top: 1px solid var(--daan-border);
+    padding-top: var(--daan-space-4);
+}
+
+.daan-learning-module h4 {
+    margin: 0 0 var(--daan-space-2);
+    color: var(--daan-text-secondary);
+    font-size: var(--daan-font-size-xs);
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: .04em;
+}
+
+.daan-learning-module ul {
+    display: flex;
+    flex-direction: column;
+    gap: var(--daan-space-1);
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.daan-learning-module a {
+    display: flex;
+    min-height: 2.75rem;
+    align-items: flex-start;
+    gap: var(--daan-space-2);
+    border-radius: var(--daan-radius-sm);
+    padding: var(--daan-space-2);
+    color: var(--daan-text-secondary);
+    font-size: var(--daan-font-size-sm);
+    text-decoration: none;
+    overflow-wrap: anywhere;
+}
+
+.daan-learning-module a:hover,
+.daan-learning-module a.is-current {
+    background: var(--daan-light-blue);
+    color: var(--daan-primary-navy);
+}
+
+.daan-stack {
+    display: flex;
+    flex-direction: column;
+    gap: var(--daan-space-5);
+}
+
+.daan-learning-material-stats {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: var(--daan-space-3);
+}
+
+.daan-learning-material-stat {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    align-items: center;
+    gap: var(--daan-space-1) var(--daan-space-3);
+    min-width: 0;
+    border: 1px solid var(--daan-border);
+    border-radius: var(--daan-radius-lg);
+    background: var(--daan-surface);
+    padding: var(--daan-space-4);
+    box-shadow: var(--daan-shadow-sm);
+}
+
+.daan-learning-material-stat svg {
+    grid-row: 1 / 3;
+    width: 1.5rem;
+    height: 1.5rem;
+    color: var(--daan-primary-blue);
+}
+
+.daan-learning-material-stat span {
+    color: var(--daan-text-secondary);
+    font-size: var(--daan-font-size-xs);
+}
+
+.daan-learning-material-stat strong {
+    color: var(--daan-primary-navy);
+    font-size: 1.5rem;
+}
+
+.daan-learning-progress-card {
+    display: grid;
+    grid-template-columns: minmax(12rem, 1fr) minmax(10rem, 2fr) auto;
+    align-items: center;
+    gap: var(--daan-space-4);
+}
+
+.daan-learning-progress-track {
+    height: .55rem;
+    overflow: hidden;
+    border-radius: 999px;
+    background: #dfe7f0;
+}
+
+.daan-learning-progress-track span {
+    display: block;
+    height: 100%;
+    border-radius: inherit;
+    background: var(--daan-primary-blue);
+}
+
+.daan-learning-category-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: var(--daan-space-4);
+}
+
+.daan-learning-category-card {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr);
+    gap: var(--daan-space-3);
+    min-height: 9.5rem;
+    border: 1px solid var(--daan-border);
+    border-radius: var(--daan-radius-lg);
+    background: var(--daan-surface);
+    padding: var(--daan-space-5);
+    color: var(--daan-text-primary);
+    text-decoration: none;
+    box-shadow: var(--daan-shadow-sm);
+    transition: border-color var(--daan-transition-fast), box-shadow var(--daan-transition-fast), transform var(--daan-transition-fast);
+}
+
+.daan-learning-category-card:hover,
+.daan-learning-category-card.is-active {
+    border-color: #aebed2;
+    box-shadow: var(--daan-shadow-md);
+    color: var(--daan-text-primary);
+    transform: translateY(-1px);
+}
+
+.daan-learning-category-card.is-active {
+    background: var(--daan-light-blue);
+}
+
+.daan-learning-category-card > svg {
+    width: 1.75rem;
+    height: 1.75rem;
+    color: var(--daan-primary-blue);
+}
+
+.daan-learning-category-card h3 {
+    margin: 0;
+    color: var(--daan-primary-navy);
+    font-size: var(--daan-font-size-base);
+}
+
+.daan-learning-category-card p {
+    margin: var(--daan-space-2) 0;
+    color: var(--daan-text-secondary);
+    font-size: var(--daan-font-size-sm);
+    line-height: 1.5;
+}
+
+.daan-learning-category-card span {
+    color: var(--daan-primary-blue);
+    font-size: var(--daan-font-size-xs);
+    font-weight: 700;
+}
+
+.daan-learning-material-filters {
+    display: grid;
+    grid-template-columns: minmax(12rem, 1.8fr) repeat(4, minmax(8rem, 1fr));
+    align-items: end;
+    gap: var(--daan-space-3);
+    margin-top: var(--daan-space-5);
+}
+
+.daan-learning-filter-actions {
+    grid-column: 1 / -1;
+    display: flex;
+    gap: var(--daan-space-2);
+}
+
+.daan-learning-result-count {
+    color: var(--daan-text-secondary);
+    font-size: var(--daan-font-size-sm);
+}
+
+.daan-learning-material-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: var(--daan-space-4);
+}
+
+.daan-learning-material-card {
+    display: flex;
+    min-width: 0;
+    flex-direction: column;
+    border: 1px solid var(--daan-border);
+    border-radius: var(--daan-radius-lg);
+    background: var(--daan-surface);
+    padding: var(--daan-space-5);
+    box-shadow: var(--daan-shadow-sm);
+}
+
+.daan-learning-material-card-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--daan-space-2);
+}
+
+.daan-material-type {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--daan-space-2);
+    color: var(--daan-primary-blue);
+    font-size: var(--daan-font-size-xs);
+    font-weight: 700;
+}
+
+.daan-material-type svg {
+    width: 1rem;
+    height: 1rem;
+}
+
+.daan-learning-category-label {
+    margin: var(--daan-space-4) 0 var(--daan-space-1);
+    color: var(--daan-text-secondary);
+    font-size: var(--daan-font-size-xs);
+}
+
+.daan-learning-material-card h3 {
+    margin: 0;
+    color: var(--daan-primary-navy);
+    font-size: 1.05rem;
+}
+
+.daan-learning-material-description {
+    display: -webkit-box;
+    margin: var(--daan-space-3) 0;
+    overflow: hidden;
+    color: var(--daan-text-secondary);
+    font-size: var(--daan-font-size-sm);
+    line-height: 1.55;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 3;
+}
+
+.daan-learning-material-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--daan-space-3);
+    margin-top: auto;
+    color: var(--daan-text-secondary);
+    font-size: var(--daan-font-size-xs);
+}
+
+.daan-learning-material-meta span {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--daan-space-1);
+}
+
+.daan-learning-material-meta svg {
+    width: .95rem;
+    height: .95rem;
+}
+
+.daan-learning-material-card-actions {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--daan-space-2);
+    margin-top: var(--daan-space-4);
+}
+
+.daan-icon-button {
+    display: inline-flex;
+    width: 2.75rem;
+    height: 2.75rem;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid var(--daan-border);
+    border-radius: var(--daan-radius-md);
+    background: var(--daan-surface);
+    color: var(--daan-primary-navy);
+}
+
+.daan-icon-button:hover {
+    background: var(--daan-hover-surface);
+}
+
+.daan-learning-pagination {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: var(--daan-space-3);
+    margin-top: var(--daan-space-5);
+    color: var(--daan-text-secondary);
+    font-size: var(--daan-font-size-sm);
+}
+
+.daan-recent-material-list {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--daan-space-2);
+}
+
+.daan-recent-material-list a {
+    display: flex;
+    justify-content: space-between;
+    gap: var(--daan-space-3);
+    border-bottom: 1px solid var(--daan-border);
+    padding: var(--daan-space-3) 0;
+    color: var(--daan-primary-navy);
+    text-decoration: none;
+}
+
+.daan-recent-material-list small {
+    color: var(--daan-text-secondary);
+}
+
+.daan-learning-material-viewer {
+    min-width: 0;
+}
+
+.daan-learning-material-document {
+    margin-top: var(--daan-space-5);
+    border: 1px solid var(--daan-border);
+    border-radius: var(--daan-radius-lg);
+    background: var(--daan-surface);
+    box-shadow: var(--daan-shadow-sm);
+}
+
+.daan-learning-material-viewer-header {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: var(--daan-space-5);
+    border-bottom: 1px solid var(--daan-border);
+    padding: var(--daan-space-6);
+}
+
+.daan-learning-material-viewer-header h1 {
+    margin: var(--daan-space-2) 0;
+    color: var(--daan-primary-navy);
+}
+
+.daan-learning-viewer-summary {
+    max-width: 48rem;
+    color: var(--daan-text-secondary);
+}
+
+.daan-learning-viewer-content {
+    max-width: 48rem;
+    margin-inline: auto;
+    padding: var(--daan-space-8) var(--daan-space-6);
+    color: var(--daan-text-primary);
+    font-size: 1rem;
+    line-height: 1.75;
+}
+
+.daan-learning-viewer-content h2,
+.daan-learning-viewer-content h3,
+.daan-learning-viewer-content h4 {
+    margin: var(--daan-space-6) 0 var(--daan-space-3);
+    color: var(--daan-primary-navy);
+}
+
+.daan-learning-viewer-content p {
+    margin: 0 0 var(--daan-space-4);
+}
+
+.daan-learning-viewer-content ul,
+.daan-learning-viewer-content ol {
+    margin: 0 0 var(--daan-space-4);
+    padding-left: var(--daan-space-5);
+}
+
+.daan-learning-viewer-content table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.daan-learning-viewer-content th,
+.daan-learning-viewer-content td {
+    border: 1px solid var(--daan-border);
+    padding: var(--daan-space-2);
+    text-align: left;
+}
+
+.daan-learning-pdf-viewer {
+    width: 100%;
+    height: 36rem;
+    border: 1px solid var(--daan-border);
+    border-radius: var(--daan-radius-md);
+}
+
+.daan-learning-infographic {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    margin-inline: auto;
+    border-radius: var(--daan-radius-md);
+}
+
+.daan-learning-video {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    overflow: hidden;
+    border-radius: var(--daan-radius-md);
+}
+
+.daan-learning-video iframe {
+    width: 100%;
+    height: 100%;
+    border: 0;
+}
+
+.daan-learning-viewer-footer {
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    align-items: center;
+    gap: var(--daan-space-3);
+    border-top: 1px solid var(--daan-border);
+    padding: var(--daan-space-4) var(--daan-space-6);
+}
+
+.daan-learning-viewer-footer > :last-child {
+    justify-self: end;
+}
+
+.daan-language-switch {
+    display: inline-flex;
+    width: fit-content;
+    border: 1px solid var(--daan-border);
+    border-radius: var(--daan-radius-md);
+    overflow: hidden;
+}
+
+.daan-language-switch a {
+    padding: .55rem .85rem;
+    color: var(--daan-text-secondary);
+    font-size: var(--daan-font-size-sm);
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.daan-language-switch a + a {
+    border-left: 1px solid var(--daan-border);
+}
+
+.daan-language-switch a.is-active {
+    background: var(--daan-primary-blue);
+    color: var(--daan-surface);
+}
+
+.daan-exam-stat-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: var(--daan-space-3);
+}
+
+.daan-exam-stat-grid article,
+.daan-exam-result-grid article {
+    display: flex;
+    flex-direction: column;
+    border: 1px solid var(--daan-border);
+    border-radius: var(--daan-radius-lg);
+    background: var(--daan-surface);
+    padding: var(--daan-space-4);
+}
+
+.daan-exam-stat-grid span,
+.daan-exam-result-grid span {
+    color: var(--daan-text-secondary);
+    font-size: var(--daan-font-size-xs);
+}
+
+.daan-exam-stat-grid strong {
+    margin-top: var(--daan-space-1);
+    color: var(--daan-primary-navy);
+    font-size: 1.35rem;
+}
+
+.daan-exam-facts {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--daan-space-5);
+    color: var(--daan-text-secondary);
+}
+
+.daan-exam-instructions {
+    margin: 0;
+    padding-left: var(--daan-space-5);
+    color: var(--daan-text-secondary);
+    line-height: 1.8;
+}
+
+.daan-exam-category-result {
+    margin-top: var(--daan-space-3);
+}
+
+.daan-exam-category-result > div:first-child {
+    display: flex;
+    justify-content: space-between;
+    color: var(--daan-text-secondary);
+    font-size: var(--daan-font-size-sm);
+}
+
+.daan-exam-progress {
+    height: .5rem;
+    margin-top: var(--daan-space-2);
+    overflow: hidden;
+    border-radius: 999px;
+    background: #dfe7f0;
+}
+
+.daan-exam-progress span {
+    display: block;
+    height: 100%;
+    border-radius: inherit;
+    background: var(--daan-primary-blue);
+}
+
+.daan-exam-taking {
+    max-width: 78rem;
+    margin-inline: auto;
+}
+
+.daan-exam-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--daan-space-4);
+    border-bottom: 1px solid var(--daan-border);
+    padding: var(--daan-space-4) 0;
+}
+
+.daan-exam-header h1 {
+    margin: var(--daan-space-1) 0 0;
+    color: var(--daan-primary-navy);
+    font-size: 1.35rem;
+}
+
+.daan-exam-language-and-timer {
+    display: flex;
+    align-items: center;
+    gap: var(--daan-space-3);
+}
+
+.daan-exam-language-and-timer strong {
+    min-width: 5.5rem;
+    border: 1px solid var(--daan-border);
+    border-radius: var(--daan-radius-md);
+    background: var(--daan-surface);
+    padding: .65rem;
+    text-align: center;
+    color: var(--daan-primary-navy);
+}
+
+.daan-exam-layout {
+    display: grid;
+    grid-template-columns: 12rem minmax(0, 1fr);
+    gap: var(--daan-space-5);
+    margin-top: var(--daan-space-5);
+}
+
+.daan-exam-navigator {
+    align-self: start;
+    border: 1px solid var(--daan-border);
+    border-radius: var(--daan-radius-lg);
+    background: var(--daan-surface);
+    padding: var(--daan-space-4);
+}
+
+.daan-exam-navigator > div {
+    display: grid;
+    grid-template-columns: repeat(4, 2.25rem);
+    gap: var(--daan-space-2);
+    margin-top: var(--daan-space-3);
+}
+
+.daan-exam-navigator button {
+    width: 2.25rem;
+    height: 2.25rem;
+    border: 1px solid var(--daan-border);
+    border-radius: var(--daan-radius-sm);
+    background: var(--daan-surface);
+    color: var(--daan-text-secondary);
+}
+
+.daan-exam-navigator button.is-current {
+    border-color: var(--daan-primary-blue);
+    background: var(--daan-light-blue);
+    color: var(--daan-primary-navy);
+}
+
+.daan-exam-navigator button.is-answered {
+    background: var(--daan-success);
+    color: var(--daan-surface);
+}
+
+.daan-exam-question-area {
+    min-width: 0;
+}
+
+.daan-exam-question {
+    border: 1px solid var(--daan-border);
+    border-radius: var(--daan-radius-lg);
+    background: var(--daan-surface);
+    padding: clamp(var(--daan-space-5), 4vw, var(--daan-space-8));
+    box-shadow: var(--daan-shadow-sm);
+}
+
+.daan-exam-question-count {
+    color: var(--daan-primary-blue);
+    font-size: var(--daan-font-size-xs);
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+.daan-exam-question h2 {
+    margin: var(--daan-space-3) 0 var(--daan-space-5);
+    color: var(--daan-primary-navy);
+    line-height: 1.45;
+}
+
+.daan-exam-choices {
+    display: flex;
+    flex-direction: column;
+    gap: var(--daan-space-3);
+}
+
+.daan-exam-choices label {
+    display: flex;
+    min-height: 3.5rem;
+    align-items: center;
+    gap: var(--daan-space-3);
+    border: 1px solid var(--daan-border);
+    border-radius: var(--daan-radius-md);
+    padding: var(--daan-space-3) var(--daan-space-4);
+    cursor: pointer;
+}
+
+.daan-exam-choices label:has(input:checked) {
+    border-color: var(--daan-primary-blue);
+    background: var(--daan-light-blue);
+}
+
+.daan-exam-controls {
+    display: grid;
+    grid-template-columns: 1fr 1fr auto;
+    gap: var(--daan-space-3);
+    margin-top: var(--daan-space-4);
+}
+
+.daan-exam-controls form {
+    text-align: right;
+}
+
+.daan-exam-result-summary {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    align-items: start;
+    gap: var(--daan-space-4);
+}
+
+.daan-exam-result-grid {
+    grid-column: 1 / -1;
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: var(--daan-space-3);
+}
+
+.daan-exam-result-grid strong {
+    margin-top: var(--daan-space-1);
+    color: var(--daan-primary-navy);
+    font-size: 1.25rem;
+}
+
+.daan-exam-review-item {
+    border-top: 1px solid var(--daan-border);
+    padding: var(--daan-space-5) 0;
+}
+
+.daan-exam-review-item ul {
+    display: grid;
+    gap: var(--daan-space-2);
+    margin: var(--daan-space-3) 0;
+    padding: 0;
+    list-style: none;
+}
+
+.daan-exam-review-item li {
+    border: 1px solid var(--daan-border);
+    border-radius: var(--daan-radius-md);
+    padding: var(--daan-space-3);
+}
+
+.daan-exam-review-item li.is-selected {
+    border-color: var(--daan-primary-blue);
+}
+
+.daan-exam-review-item li.is-correct {
+    background: var(--daan-success-surface);
+}
+
+.daan-exam-review-item li span {
+    float: right;
+    color: var(--daan-success);
+    font-size: var(--daan-font-size-xs);
+    font-weight: 700;
+}
+
+.daan-exam-history-table {
+    overflow-x: auto;
+}
+
+.daan-exam-history-table table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.daan-exam-history-table th,
+.daan-exam-history-table td {
+    border-bottom: 1px solid var(--daan-border);
+    padding: var(--daan-space-3);
+    text-align: left;
+}
+
+.daan-lesson-indicator {
+    display: inline-flex;
+    width: 1.1rem;
+    height: 1.1rem;
+    flex: 0 0 1.1rem;
+    margin-top: .1rem;
+}
+
+.daan-lesson-indicator svg {
+    width: 1rem;
+    height: 1rem;
+}
+
+.daan-learning-main {
+    min-width: 0;
+}
+
+.daan-learning-lesson {
+    min-height: 30rem;
+    border: 1px solid var(--daan-border);
+    border-radius: var(--daan-radius-lg);
+    background: var(--daan-surface);
+    padding: clamp(1.25rem, 3vw, 2rem);
+    box-shadow: var(--daan-shadow-sm);
+}
+
+.daan-learning-lesson h1 {
+    margin: var(--daan-space-2) 0 0;
+    color: var(--daan-primary-navy);
+    font-size: clamp(1.5rem, 3vw, 2rem);
+    font-weight: 700;
+    line-height: 1.25;
+}
+
+.daan-learning-lesson-summary {
+    margin: var(--daan-space-4) 0 0;
+    color: var(--daan-text-secondary);
+    font-size: var(--daan-font-size-lg);
+    line-height: 1.6;
+}
+
+.daan-learning-content {
+    min-height: 12rem;
+    margin-top: var(--daan-space-6);
+    color: var(--daan-text-primary);
+    font-size: var(--daan-font-size-base);
+    line-height: 1.8;
+    overflow-wrap: anywhere;
+}
+
+.daan-lesson-actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--daan-space-3);
+    margin-top: var(--daan-space-8);
+    border-top: 1px solid var(--daan-border);
+    padding-top: var(--daan-space-5);
+}
+
+.daan-lesson-actions form {
+    margin: 0;
+}
+
+.daan-profile-content {
+    gap: var(--daan-space-5);
+}
+
+.daan-profile-overview {
+    display: flex;
+    align-items: flex-start;
+    gap: var(--daan-space-5);
+}
+
+.daan-profile-avatar {
+    display: flex;
+    width: 4.5rem;
+    height: 4.5rem;
+    flex: 0 0 4.5rem;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid #d5e1ee;
+    border-radius: 50%;
+    background: var(--daan-light-blue);
+    color: var(--daan-primary-navy);
+}
+
+.daan-profile-avatar svg {
+    width: 2rem;
+    height: 2rem;
+}
+
+.daan-profile-overview-content {
+    min-width: 0;
+    flex: 1;
+}
+
+.daan-profile-title-row,
+.daan-profile-section-heading {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: var(--daan-space-4);
+}
+
+.daan-profile-meta {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: var(--daan-space-4);
+    margin: var(--daan-space-5) 0 0;
+}
+
+.daan-profile-meta > div {
+    min-width: 0;
+}
+
+.daan-profile-meta dt,
+.daan-summary-label {
+    color: var(--daan-text-secondary);
+    font-size: var(--daan-font-size-xs);
+    font-weight: 600;
+}
+
+.daan-profile-meta dd {
+    display: flex;
+    min-height: 1.75rem;
+    align-items: center;
+    margin: var(--daan-space-1) 0 0;
+    color: var(--daan-text-primary);
+    font-size: var(--daan-font-size-sm);
+    font-weight: 500;
+    overflow-wrap: anywhere;
+}
+
+.daan-profile-form {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: var(--daan-space-4);
+    margin-top: var(--daan-space-5);
+}
+
+.daan-profile-form > div,
+.daan-profile-form-grid > div {
+    min-width: 0;
+    width: 100%;
+}
+
+.daan-profile-form-grid {
+    display: grid;
+    width: 100%;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--daan-space-4);
+}
+
+.daan-form-grid-full {
+    grid-column: 1 / -1;
+}
+
+.daan-label-optional {
+    color: var(--daan-text-secondary);
+    font-size: var(--daan-font-size-xs);
+    font-weight: 400;
+}
+
+.daan-profile-divider {
+    height: 1px;
+    margin: var(--daan-space-6) 0;
+    background: var(--daan-border);
+}
+
+.daan-email-change-form,
+.daan-password-form {
+    display: grid;
+    width: 100%;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: end;
+}
+
+.daan-email-change-form > button,
+.daan-password-form > button {
+    justify-self: start;
+}
+
+.daan-profile-summary-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 12rem), 1fr));
+    gap: var(--daan-space-3);
+}
+
+.daan-summary-card {
+    display: flex;
+    min-width: 0;
+    min-height: 7rem;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: var(--daan-space-2);
+    border: 1px solid var(--daan-border);
+    border-radius: var(--daan-radius-md);
+    background: #fbfdff;
+    padding: var(--daan-space-4);
+}
+
+.daan-summary-value {
+    color: var(--daan-primary-navy);
+    font-size: 1.5rem;
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+.daan-summary-note {
+    color: var(--daan-text-secondary);
+    font-size: var(--daan-font-size-xs);
+    line-height: 1.5;
+    overflow-wrap: anywhere;
+}
+
+.daan-preference-list {
+    width: 100%;
+    border-top: 1px solid var(--daan-border);
+}
+
+.daan-preference-row {
+    display: flex;
+    min-height: 3.75rem;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--daan-space-4);
+    border-bottom: 1px solid var(--daan-border);
+    color: var(--daan-text-primary);
+    font-size: var(--daan-font-size-sm);
+    cursor: pointer;
+}
+
+.daan-toggle-control {
+    position: relative;
+    display: inline-flex;
+    width: 2.75rem;
+    height: 1.55rem;
+    flex: 0 0 2.75rem;
+    align-items: center;
+}
+
+.daan-toggle-control input {
+    position: absolute;
+    z-index: 1;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    opacity: 0;
+    cursor: pointer;
+}
+
+.daan-toggle-track {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    border: 1px solid #94a3b8;
+    border-radius: var(--daan-radius-pill);
+    background: #e2e8f0;
+    pointer-events: none;
+    transition: background-color var(--daan-transition-fast), border-color var(--daan-transition-fast);
+}
+
+.daan-toggle-track::before {
+    position: absolute;
+    top: 2px;
+    left: 2px;
+    width: 1.1rem;
+    height: 1.1rem;
+    border-radius: 50%;
+    background: var(--daan-surface);
+    box-shadow: 0 1px 2px rgb(15 23 42 / 18%);
+    content: "";
+    transition: transform var(--daan-transition-fast);
+}
+
+.daan-toggle-control input:checked + .daan-toggle-track {
+    border-color: var(--daan-primary-blue);
+    background: var(--daan-primary-blue);
+}
+
+.daan-toggle-control input:checked + .daan-toggle-track::before {
+    transform: translateX(1.15rem);
+}
+
+.daan-toggle-control input:focus-visible + .daan-toggle-track {
+    outline: 3px solid var(--daan-focus-ring);
+    outline-offset: 3px;
+}
+
+.daan-assistance-stack {
+    display: flex;
+    flex-direction: column;
+    gap: var(--daan-space-5);
+}
+
+.daan-document-upload-form {
+    display: grid;
+    grid-template-columns: minmax(12rem, 1fr) minmax(16rem, 2fr) auto;
+    align-items: end;
+    gap: var(--daan-space-4);
+}
+
+.daan-document-dropzone {
+    display: flex;
+    min-height: 8.5rem;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: var(--daan-space-2);
+    border: 1px dashed #9aadc2;
+    border-radius: var(--daan-radius-lg);
+    background: #fafdff;
+    padding: var(--daan-space-4);
+    text-align: center;
+    cursor: pointer;
+}
+
+.daan-document-dropzone svg {
+    width: 2rem;
+    height: 2rem;
+    color: var(--daan-primary-blue);
+}
+
+.daan-document-dropzone span {
+    color: var(--daan-text-secondary);
+    font-size: var(--daan-font-size-xs);
+}
+
+.daan-document-dropzone input {
+    max-width: 18rem;
+    margin-top: var(--daan-space-2);
+}
+
+.daan-document-list {
+    display: grid;
+    gap: var(--daan-space-2);
+}
+
+.daan-document-list a {
+    display: flex;
+    align-items: center;
+    gap: var(--daan-space-3);
+    border-bottom: 1px solid var(--daan-border);
+    padding: var(--daan-space-3) 0;
+    color: var(--daan-primary-navy);
+    text-decoration: none;
+}
+
+.daan-document-list a svg {
+    width: 1.25rem;
+    height: 1.25rem;
+    color: var(--daan-primary-blue);
+}
+
+.daan-document-list span {
+    display: flex;
+    min-width: 0;
+    flex-direction: column;
+}
+
+.daan-document-list small {
+    margin-top: var(--daan-space-1);
+    color: var(--daan-text-secondary);
+    text-transform: capitalize;
+}
+
+.daan-document-history-table {
+    overflow-x: auto;
+}
+
+.daan-document-history-table table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.daan-document-history-table th,
+.daan-document-history-table td {
+    border-bottom: 1px solid var(--daan-border);
+    padding: var(--daan-space-3);
+    text-align: left;
+    text-transform: capitalize;
+}
+
+.daan-document-actions {
+    display: flex;
+    gap: var(--daan-space-2);
+}
+
+.daan-document-actions form {
+    margin: 0;
+}
+
+.daan-document-results-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--daan-space-5);
+}
+
+.daan-extracted-fields {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--daan-space-3);
+}
+
+.daan-extracted-fields small {
+    display: block;
+    margin-top: var(--daan-space-1);
+    color: var(--daan-text-secondary);
+}
+
+.daan-extracted-text {
+    max-height: 32rem;
+    overflow: auto;
+    border: 1px solid var(--daan-border);
+    border-radius: var(--daan-radius-md);
+    background: #f8fafc;
+    padding: var(--daan-space-4);
+    color: var(--daan-text-primary);
+    font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    font-size: var(--daan-font-size-xs);
+    line-height: 1.6;
+    white-space: pre-wrap;
+}
+
+.daan-document-question-form {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: var(--daan-space-2);
+}
+
+.daan-ai-layout {
+    display: grid;
+    grid-template-columns: 15rem minmax(0, 1fr);
+    gap: var(--daan-space-5);
+}
+
+.daan-ai-sidebar {
+    align-self: start;
+    border: 1px solid var(--daan-border);
+    border-radius: var(--daan-radius-lg);
+    background: var(--daan-surface);
+    padding: var(--daan-space-4);
+}
+
+.daan-ai-conversation-list {
+    display: flex;
+    flex-direction: column;
+    gap: var(--daan-space-1);
+}
+
+.daan-ai-conversation-list a {
+    border-radius: var(--daan-radius-sm);
+    padding: var(--daan-space-2);
+    color: var(--daan-text-secondary);
+    font-size: var(--daan-font-size-sm);
+    text-decoration: none;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.daan-ai-conversation-list a:hover,
+.daan-ai-conversation-list a.is-active {
+    background: var(--daan-light-blue);
+    color: var(--daan-primary-navy);
+}
+
+.daan-ai-chat {
+    display: flex;
+    min-height: 34rem;
+    flex-direction: column;
+    padding: 0;
+}
+
+.daan-ai-chat-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--daan-space-3);
+    border-bottom: 1px solid var(--daan-border);
+    padding: var(--daan-space-4) var(--daan-space-5);
+}
+
+.daan-ai-brand {
+    display: flex;
+    align-items: center;
+    gap: var(--daan-space-3);
+}
+
+.daan-ai-brand > svg {
+    width: 2.25rem;
+    height: 2.25rem;
+    color: var(--daan-primary-blue);
+}
+
+.daan-ai-brand h1 {
+    margin: 0;
+    color: var(--daan-primary-navy);
+    font-size: 1.1rem;
+}
+
+.daan-ai-brand p {
+    margin: var(--daan-space-1) 0 0;
+    color: var(--daan-text-secondary);
+    font-size: var(--daan-font-size-xs);
+}
+
+.daan-ai-messages {
+    display: flex;
+    min-height: 23rem;
+    flex: 1;
+    flex-direction: column;
+    gap: var(--daan-space-4);
+    overflow-y: auto;
+    padding: var(--daan-space-5);
+}
+
+.daan-ai-welcome {
+    max-width: 42rem;
+    margin: auto;
+    text-align: center;
+}
+
+.daan-ai-welcome h2 {
+    color: var(--daan-primary-navy);
+}
+
+.daan-ai-welcome p {
+    color: var(--daan-text-secondary);
+}
+
+.daan-ai-prompts {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: var(--daan-space-2);
+    margin-top: var(--daan-space-4);
+}
+
+.daan-ai-prompts form {
+    margin: 0;
+}
+
+.daan-ai-prompts button {
+    border: 1px solid var(--daan-border);
+    border-radius: var(--daan-radius-pill);
+    background: var(--daan-surface);
+    padding: .55rem .8rem;
+    color: var(--daan-primary-navy);
+    font-size: var(--daan-font-size-xs);
+}
+
+.daan-ai-message {
+    max-width: 44rem;
+    border: 1px solid var(--daan-border);
+    border-radius: var(--daan-radius-lg);
+    padding: var(--daan-space-4);
+}
+
+.daan-ai-message-user {
+    align-self: flex-end;
+    background: var(--daan-light-blue);
+}
+
+.daan-ai-message-assistant {
+    align-self: flex-start;
+    background: var(--daan-surface);
+}
+
+.daan-ai-message > strong {
+    display: block;
+    margin-bottom: var(--daan-space-2);
+    color: var(--daan-primary-navy);
+    font-size: var(--daan-font-size-xs);
+}
+
+.daan-ai-source-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--daan-space-2);
+    margin-top: var(--daan-space-3);
+    border-top: 1px solid var(--daan-border);
+    padding-top: var(--daan-space-3);
+    font-size: var(--daan-font-size-xs);
+}
+
+.daan-ai-source-list strong {
+    width: 100%;
+}
+
+.daan-ai-compose {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: var(--daan-space-2);
+    border-top: 1px solid var(--daan-border);
+    padding: var(--daan-space-4) var(--daan-space-5);
+}
+
+.daan-ai-source-details {
+    border-top: 1px solid var(--daan-border);
+    padding: var(--daan-space-3) var(--daan-space-5);
+    font-size: var(--daan-font-size-xs);
+}
+
+.daan-ai-source-details a {
+    display: block;
+    margin-top: var(--daan-space-2);
+}
+
+.daan-role-action-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--daan-space-4);
+}
+
+.daan-role-action-card {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    align-items: center;
+    gap: var(--daan-space-2) var(--daan-space-3);
+    min-height: 8.5rem;
+    border: 1px solid var(--daan-border);
+    border-radius: var(--daan-radius-lg);
+    background: var(--daan-surface);
+    padding: var(--daan-space-5);
+    color: var(--daan-primary-navy);
+    text-decoration: none;
+    box-shadow: var(--daan-shadow-sm);
+}
+
+.daan-role-action-card:hover {
+    border-color: #aebed2;
+    box-shadow: var(--daan-shadow-md);
+    color: var(--daan-primary-navy);
+}
+
+.daan-role-action-card svg {
+    grid-row: 1 / 3;
+    width: 1.75rem;
+    height: 1.75rem;
+    color: var(--daan-primary-blue);
+}
+
+.daan-role-action-card strong {
+    font-size: var(--daan-font-size-base);
+}
+
+.daan-role-action-card span {
+    color: var(--daan-text-secondary);
+    font-size: var(--daan-font-size-xs);
+}
+

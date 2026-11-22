@@ -1,0 +1,11 @@
+/vendor/
+/.env
+/storage/logs/*.log
+/storage/uploads/*
+/storage/cache/*
+/public/uploads/*
+!.gitkeep
+.phpunit.cache/
+.idea/
+.vscode/*
+!.vscode/extensions.json
