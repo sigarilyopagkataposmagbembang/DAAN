@@ -439,7 +439,42 @@ try {
             '/practice-exam' => ['registered_user', 'mentor'],
             '/results' => ['registered_user', 'mentor'],
         ];
-        AuthMiddleware::requireAnyRole($roleAccess[$path] ?? ['registered_user']);
+        // Admin routes
+    if ($path === '/admin') {
+        AuthMiddleware::requireAdministrator();
+        $title = 'Admin Dashboard';
+        $description = 'Platform administration workspace';
+        $contentView = DAAN_ROOT . '/app/views/admin/content.php';
+        require DAAN_ROOT . '/app/includes/admin_layout.php';
+        exit;
+    }
+
+    if ($path === '/admin/users') {
+        AuthMiddleware::requireAdministrator();
+        $repo = new \Daan\Repositories\UserRepository(database_connection());
+        $users = $repo->findAll();
+        $title = 'User Management';
+        $description = 'Review and manage registered accounts';
+        if (!is_array($users)) {
+            $users = [];
+        }
+        $currentPath = '/admin/users';
+        $contentView = DAAN_ROOT . '/app/views/admin/content.php';
+        require DAAN_ROOT . '/app/includes/admin_layout.php';
+        exit;
+    }
+
+    if ($path === '/admin/users/create') {
+        AuthMiddleware::requireAdministrator();
+        $title = 'Create User';
+        $description = 'Create a new registered account';
+        $currentPath = '/admin/users/create';
+        $contentView = DAAN_ROOT . '/app/views/admin/create_user.php';
+        require DAAN_ROOT . '/app/includes/admin_layout.php';
+        exit;
+    }
+
+    AuthMiddleware::requireAnyRole($roleAccess[$path] ?? ['registered_user']);
         [$title, $description] = $registeredPages[$path];
         $currentPath = $path;
         if ($path === '/my-courses') {

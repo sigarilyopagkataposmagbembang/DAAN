@@ -23,6 +23,13 @@ final class UserRepository
         return is_array($user) ? $user : null;
     }
 
+    public function findAll(): array
+    {
+        return $this->database->query(
+            'SELECT id, name, email, role, is_active FROM users ORDER BY name'
+        )->fetchAll();
+    }
+
     public function create(string $name, string $email, string $passwordHash): string
     {
         $nameParts = preg_split('/\s+/u', trim($name), -1, PREG_SPLIT_NO_EMPTY) ?: [];
