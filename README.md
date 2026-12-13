@@ -1,270 +1,130 @@
-# 🚗 DAAN
-### Driver Assistance and Navigation
+# DAAN (Driver Assistance and Navigation)
 
-**Better information. Better preparation. Safer journeys.**
+**DAAN** is an independent Filipino driver assistance and education platform. It is not a replacement for the official LTMS.
 
-DAAN is an independent Filipino driver assistance and education platform designed to make driving information, licensing guidance, and driver education more accessible.
+## Foundation Status
 
-Built as a companion platform to the **Land Transportation Management System (LTMS)**, DAAN aims to simplify the Filipino driving experience through accessible information, educational resources, and technology-assisted guidance.
+This repository contains the complete native PHP 8.3+ foundation with:
 
-> ⚠️ DAAN is an independent platform. It does not replace, represent, or operate as an official government service or the LTMS.
+- Public front controller and landing page
+- Routed public and dashboard shells
+- Reusable PHP layout components
+- Native session authentication
+- PDO PostgreSQL access (Supabase)
+- PostgreSQL migrations and seeds
+- Role-based access control for 5 user roles
+- Course enrollment workflow
+- Notification and audit systems
 
----
+## Technology Stack
 
-## 📌 Project Overview
+| Category | Tools |
+|----------|-------|
+| **Language** | PHP 8.3+ |
+| **Database** | PostgreSQL (via Supabase & `pdo_pgsql`) |
+| **Package Management** | Composer |
+| **Frontend** | HTML, Tailwind CSS, Bootstrap 5, JavaScript, Lucide icons |
+| **Charts** | Chart.js, SweetAlert2 |
 
-DAAN brings essential driver information, educational resources, and assistance tools into one accessible platform.
+**No MVC framework, JavaScript UI framework, or Supabase Auth is used.**
 
-The project is currently built on an initial native PHP foundation, with an architecture designed to support future features such as:
-
-- 📚 Driver education and learning materials
-- 📝 Theoretical Driving Course (TDC) practice examinations
-- 🤖 AI-powered driver assistance
-- 📄 Document scanning and OCR processing
-- 📊 Learning progress and assessment results
-- 🛠️ Administrative content and user management
-
-## 🚧 Development Status
-
-**Foundation established · Feature development ongoing**
-
-| Component | Status |
-|---|---|
-| Public landing page | ✅ Implemented |
-| Application routing | ✅ Implemented |
-| Reusable PHP layouts | ✅ Implemented |
-| Native session authentication | ✅ Implemented |
-| PostgreSQL integration | ✅ Implemented |
-| Database migrations and seeds | ✅ Implemented |
-| Role-based authorization structure | 🟡 Foundation |
-| Course enrollment | 🔜 Planned |
-| Learning materials | 🔜 Planned |
-| TDC practice examinations | 🔜 Planned |
-| OCR document processing | 🔜 Planned |
-| AI-powered assistance | 🔜 Planned |
-| Content management | 🔜 Planned |
-
-*Status reflects the initial foundation and should be updated as features are completed.*
-
-## 🧰 Technology Stack
-
-**Backend & Database**
-
-![PHP](https://img.shields.io/badge/PHP-8.3%2B-777BB4?style=flat-square&logo=php&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-Supabase-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Composer](https://img.shields.io/badge/Composer-Dependency%20Manager-885630?style=flat-square&logo=composer&logoColor=white)
-
-**Frontend & UI**
-
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap_5-7952B3?style=flat-square&logo=bootstrap&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-
-**Libraries & Tools**
-
-![Lucide](https://img.shields.io/badge/Lucide-Icons-F56565?style=flat-square)
-![Chart.js](https://img.shields.io/badge/Chart.js-FF6384?style=flat-square&logo=chartdotjs&logoColor=white)
-![SweetAlert2](https://img.shields.io/badge/SweetAlert2-Notifications-7066E0?style=flat-square)
-
-> DAAN uses native PHP without an MVC framework, JavaScript UI framework, or Supabase Auth. Database communication is handled through PDO using the `pdo_pgsql` extension.
-
-## ⚙️ Getting Started
-
-### 📋 Prerequisites
-
-Before running DAAN locally, make sure you have:
-
-- PHP 8.3 or later
-- Composer
-- A Supabase PostgreSQL project
-- PHP `pdo_pgsql` extension
-
-### 1. Clone the Repository
+## Quick Start
 
 ```powershell
-git clone <repository-url>
-cd DAAN
-```
+# 1. Copy environment configuration
+if (-not (Test-Path .env)) { Copy-Item .env.example .env }
 
-### 2. Install Dependencies
-
-```powershell
-if (-not (Test-Path .env)) {
-    Copy-Item .env.example .env
-}
-
+# 2. Install dependencies
 composer install
-```
 
-### 3. Configure Environment
+# 3. Configure Supabase variables in .env
+#    - DB_HOST, DB_PORT, DB_NAME, DB_USER, DB_PASSWORD
+#    - DAAN_ENABLE_DEMO_ACCOUNTS=true (for test accounts)
 
-Update your `.env` file with your Supabase PostgreSQL connection details.
-
-Make sure your database credentials remain private and are never committed to the repository.
-
-### 4. Initialize the Database
-
-```powershell
+# 4. Check database connection
 composer db:check
+
+# 5. Run migrations
 composer db:migrate
+
+# 6. Seed initial data (includes demo accounts)
 composer db:seed
-```
 
-### 5. Run the Application
-
-```powershell
+# 7. Start development server
 php -S 127.0.0.1:8000 -t public public/index.php
 ```
 
-Open DAAN in your browser:
+**Set the project web-server document root to `public/`.** Use HTTPS and a production-grade PHP web server in deployment.
 
-🌐 `http://127.0.0.1:8000`
+## Test Accounts
 
-> 💡 **Development Note:** Set your web server document root to `public/`. The built-in PHP server is intended for local development only. Production deployments should use HTTPS and a production-grade PHP web server.
+All 5 roles are pre-configured with the same password `DAAN2026!`. Enable demo accounts by setting `DAAN_ENABLE_DEMO_ACCOUNTS=true` in `.env`.
 
-📖 For complete installation and configuration instructions, see [SETUP_GUIDE.md](docs/SETUP_GUIDE.md).
+| Role | Email | Name | Permissions |
+|------|-------|------|-------------|
+| `registered_user` | `student@daan.local` | DAAN Learner | Browse public info, enroll in courses, access dashboard |
+| `course_manager` | `course@daan.local` | DAAN Course Manager | Course creation, enrollment requests, dashboard |
+| `administrator` | `admin@daan.local` | DAAN Administrator | Full platform administration |
+| `driving_instructor` | `drive@daan.local` | DAAN Driving Instructor | Driving dashboard, session coordination |
+| `mentor` | `mentor@daan.local` | DAAN Mentor | Mentor dashboard, learner progress tracking |
 
-## 🗂️ Project Structure
+## Application Structure
 
-```text
-DAAN/
-│
-├── app/
-│   ├── actions/          # Authentication request handlers
-│   ├── config/           # Application and database configuration
-│   ├── helpers/          # Shared application utilities
-│   ├── includes/         # Reusable layout components
-│   ├── middleware/       # Role-based authorization
-│   ├── repositories/     # Database access layer
-│   ├── services/         # Business logic and application services
-│   └── views/
-│       ├── public/       # Public-facing pages
-│       ├── auth/         # Authentication pages
-│       ├── user/         # Registered-user pages
-│       └── admin/        # Administrator pages
-│
-├── database/
-│   ├── migrations/       # PostgreSQL schema migrations
-│   └── seeds/            # Initial reference data
-│
-├── docs/                 # Project documentation
-│
-└── public/
-    ├── assets/           # CSS, JavaScript, and static assets
-    ├── index.php         # Application front controller
-    └── ...               # Route shims and public resources
+```
+app/
+  actions/       Request handlers for register, login, course management
+  config/        Application and PDO configuration
+  helpers/       Output escaping, redirects, CSRF, flash messages
+  includes/      Shared public and dashboard components
+  middleware/    Role-based authorization
+  repositories/  Prepared-statement data access
+  services/      Authentication, audit, business rules
+  views/         Public, auth, user, and administrator page templates
+database/
+  migrations/    Ordered PostgreSQL schema migrations
+  seeds/         Repeatable initial reference data
+public/          Web root, front controller, route shims, and assets
 ```
 
-## 🧭 Application Routes
+## Public Routes
 
-### 🌐 Public Pages
+- `/`, `/about`, `/information`, `/licensing`, `/courses`, `/login`, `/register`
 
-| Route | Description |
-|---|---|
-| `/` | Landing page |
-| `/about` | About DAAN |
-| `/information` | Driver information |
-| `/licensing` | Licensing guidance |
-| `/courses` | Available courses |
-| `/login` | User authentication |
-| `/register` | Account registration |
+## Registered-User Pages
 
-### 👤 Registered User
+- `/dashboard`, `/profile`, `/my-courses`, `/learning-materials`, `/practice-exam`, `/results`
 
-| Route | Description |
-|---|---|
-| `/dashboard` | User dashboard |
-| `/profile` | Account profile |
-| `/my-courses` | Enrolled courses |
-| `/learning-materials` | Educational resources |
-| `/practice-exam` | Practice examinations |
-| `/results` | Assessment results |
+## Administrator Pages
 
-### 🛡️ Administration
+- `/admin`, `/admin/users`, `/admin/courses`, `/admin/assessments`, `/admin/content`, `/admin/analytics`
 
-| Route | Description |
-|---|---|
-| `/admin` | Administrative dashboard |
-| `/admin/users` | User management |
-| `/admin/courses` | Course management |
-| `/admin/assessments` | Assessment management |
-| `/admin/content` | Content management |
-| `/admin/analytics` | Platform analytics |
+## Recent Implementation Highlights
 
-## 🔐 Security & Access Control
+### Role System (Migration 014)
+- Expanded `users` role constraint: `registered_user`, `administrator`, `course_manager`, `driving_instructor`, `mentor`
+- Role hierarchy: `registered_user ⊂ course_manager ⊂ driving_instructor ⊂ mentor ⊂ administrator`
+- Middleware methods: `requireRegisteredUser()`, `requireCourseManager()`, `requireDrivingInstructor()`, `requireMentor()`, `requireAdministrator()`
 
-DAAN follows a role-based access structure with separate registered-user and administrator experiences.
+### Course Enrollment Workflow
+- **POST `/courses/enroll`** - Learner submits enrollment application
+- **Course Manager review** - Approve/decline enrollment requests
+- **Notification system** - 11 template types for enrollment events
+- **Audit logging** - All actions recorded in `audit_logs` table
 
-Security considerations include:
+### Demo Accounts
+- All 5 roles available for testing
+- Full role-based access control verifiable
+- Enrollment requests persist in `course_enrollment_requests` table
 
-- 🔒 Public registration automatically assigns the `registered_user` role.
-- 🛡️ Administrator privileges are granted only through controlled database operations.
-- 🔑 Database credentials and service-role keys must never be exposed in client-side code.
-- 🗄️ Database operations use PDO and prepared statements.
-- 👤 Authentication relies on native PHP sessions.
+## Documentation
 
-For administrator account configuration and additional security instructions, refer to the setup guide.
+- [System Architecture](docs/SYSTEM_ARCHITECTURE.md)
+- [Database Design](docs/DATABASE_DESIGN.md)
+- [Development Roadmap](docs/DEVELOPMENT_ROADMAP.md)
+- [Features](docs/FEATURES.md)
+- [Setup Guide](docs/SETUP_GUIDE.md)
+- [Video Presentation Guide](docs/VIDEO_PRESENTATION_GUIDE.md)
 
-## 🎨 Design System
+## License
 
-DAAN uses a modular frontend design system to maintain consistency across public pages and authenticated dashboards.
-
-- **Primary styling:** Tailwind CSS
-- **Supporting framework:** Bootstrap 5
-- **Icons:** Lucide Icons
-- **Animations:** Custom CSS animations
-
-Main stylesheet:
-
-```text
-public/assets/css/design-system.css
-```
-
-The stylesheet imports modular design resources covering:
-
-- Design tokens
-- Reset and base styles
-- Typography
-- Layout
-- Components
-- Utilities
-- Responsive rules
-- Animations
-
-⚡ The Tailwind browser CDN is currently used as a development convenience. Production deployments should compile and self-host pinned frontend assets.
-
-## 📚 Documentation
-
-Explore the technical documentation in the `docs/` directory.
-
-| Document | Description |
-|---|---|
-| 🏗️ [System Architecture](docs/SYSTEM_ARCHITECTURE.md) | Application architecture and structure |
-| 🗄️ [Database Design](docs/DATABASE_DESIGN.md) | Database schema and relationships |
-| 🗺️ [Development Roadmap](docs/DEVELOPMENT_ROADMAP.md) | Development phases and planned improvements |
-| 📋 [Features](docs/FEATURES.md) | Application features and specifications |
-| ⚙️ [Setup Guide](docs/SETUP_GUIDE.md) | Installation and configuration |
-
----
-
-## 🌱 Our Vision
-
-We envision a more informed and prepared generation of Filipino drivers through accessible information, structured driver education, and technology-assisted guidance.
-
-DAAN is built around one simple idea:
-
-**Making the journey to becoming a responsible driver easier to understand.**
-
----
-
-<div align="center">
-
-### 🚗 DAAN
-**Driver Assistance and Navigation**
-
-*Better information. Better preparation. Safer journeys.*
-
-Made with purpose in the Philippines 🇵🇭
-
-</div>
+This project is licensed under the MIT License.
