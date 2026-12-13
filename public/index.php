@@ -2,6 +2,8 @@
 
 declare(strict_types=1);
 
+ob_start(); // Fix: Prevent headers already sent warning
+
 use Daan\Middleware\AuthMiddleware;
 use Daan\Repositories\CourseRepository;
 use Daan\Repositories\ProfileRepository;
